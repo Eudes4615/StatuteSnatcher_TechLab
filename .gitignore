@@ -1,0 +1,10 @@
+# Local editor data and temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*
